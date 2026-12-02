@@ -1,6 +1,6 @@
 """make.fun bounty entry: "The Dinner Table Argument Line".
 
-Entry (v3): Cereal is soup, and anyone who says otherwise has never eaten it at midnight standing over the sink like the rest of us.
+Entry (v4): Ranch dressing belongs on everything, and if your grandma disagrees she can pass the potatoes and admit the salad was never the point.
 Limit: one plain-text sentence, at most 180 characters (about 25 words).
 The entry is written to entry.txt with no trailing newline.
 """
@@ -8,7 +8,7 @@ The entry is written to entry.txt with no trailing newline.
 import os
 from pathlib import Path
 
-ENTRY = "Cereal is soup, and anyone who says otherwise has never eaten it at midnight standing over the sink like the rest of us."
+ENTRY = "Ranch dressing belongs on everything, and if your grandma disagrees she can pass the potatoes and admit the salad was never the point."
 
 
 def main():
