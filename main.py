@@ -1,9 +1,9 @@
 """Entry for make.fun bounty "The Dinner Table Argument Line".
-Entry text (draft v1): Honestly, turkey is just dry chicken with better PR, and we only pretend to like it because nobody wants to admit Thanksgiving dinner is overrated.
+Entry text (revised v2): Turkey is just dry chicken with better PR, and the only reason we eat it every year is that nobody at this table is brave enough to say it's overrated.
 Limit: Maximum 180 characters (about 25 words). No trailing newline is written.
 """
 import os
-ENTRY = "Honestly, turkey is just dry chicken with better PR, and we only pretend to like it because nobody wants to admit Thanksgiving dinner is overrated."
+ENTRY = "Turkey is just dry chicken with better PR, and the only reason we eat it every year is that nobody at this table is brave enough to say it's overrated."
 def main():
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
