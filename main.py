@@ -1,13 +1,22 @@
-"""Entry for make.fun bounty "The Dinner Table Argument Line".
-Entry text (revised v2): Turkey is just dry chicken with better PR, and the only reason we eat it every year is that nobody at this table is brave enough to say it's overrated.
-Limit: Maximum 180 characters (about 25 words). No trailing newline is written.
+"""make.fun bounty entry: "The Dinner Table Argument Line".
+
+Entry (v3): Cereal is soup, and anyone who says otherwise has never eaten it at midnight standing over the sink like the rest of us.
+Limit: one plain-text sentence, at most 180 characters (about 25 words).
+The entry is written to entry.txt with no trailing newline.
 """
+
 import os
-ENTRY = "Turkey is just dry chicken with better PR, and the only reason we eat it every year is that nobody at this table is brave enough to say it's overrated."
+from pathlib import Path
+
+ENTRY = "Cereal is soup, and anyone who says otherwise has never eaten it at midnight standing over the sink like the rest of us."
+
+
 def main():
-    out_dir = os.environ.get("OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+    output_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
+    output_dir.mkdir(parents=True, exist_ok=True)
+    target = output_dir / "entry.txt"
+    target.write_text(ENTRY, encoding="utf-8")
+
+
 if __name__ == "__main__":
     main()
